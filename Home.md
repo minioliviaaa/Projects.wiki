@@ -33,7 +33,7 @@ The training dataset consists of 14438 records and the test dataset consists of 
 * Deliverables:
 Valid submissions to theLeader Board website: https://coe-cmp.sjsu.edu/clp/(username is your MySJSU email and your password is your MySJSU password). 
 
-Canvas submission of report:
+* Canvas submission of report:
 1. Write a 2-page, single-spaced report describing details regarding the steps you followed for text processing and classifier model development. The report should be in PDF format and the file should be called <SJSU_ID>.pdf. Be sure to include the following in the report:
 2. Name and SJSU ID.
 3. Rank & F1-score for your submission (at the time of writing the report). If you chose not to see the leaderboard, state so.
